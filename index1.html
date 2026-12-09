@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeLink | Blood Donor Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="drop">♥</span> LifeLink</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#register">Become a Donor</a>
+      <a href="#find">Find Donors</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">GIVE BLOOD • SHARE HOPE</p>
+        <h1>Your one donation<br><span>can make a difference.</span></h1>
+        <p class="intro">LifeLink helps connect people who want to donate blood with people looking for potential donors.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#register">Become a donor</a>
+          <a class="btn secondary" href="#find">Find a donor</a>
+        </div>
+        <p class="notice">Student project demo — not an emergency or medical service.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="heart">♥</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div></div>
+    </section>
+
+    <section class="stats">
+      <div><strong id="donorCount">0</strong><span>Demo donors registered</span></div>
+      <div><strong>24/7</strong><span>Keep kindness moving</span></div>
+      <div><strong>1</strong><span>Community, many helpers</span></div>
+    </section>
+
+    <section class="section split" id="register">
+      <div>
+        <p class="eyebrow">JOIN THE COMMUNITY</p>
+        <h2>Become a donor</h2>
+        <p class="muted">Add sample details to try the project. This demo stores entries only in this browser using local storage.</p>
+        <ul class="check-list">
+          <li>Register your demo profile</li>
+          <li>Choose your blood group</li>
+          <li>Search the demo donor list</li>
+        </ul>
+      </div>
+      <form id="donorForm" class="panel">
+        <label for="name">Full name</label>
+        <input id="name" name="name" placeholder="Enter a sample name" required maxlength="50">
+        <label for="bloodGroup">Blood group</label>
+        <select id="bloodGroup" name="bloodGroup" required>
+          <option value="">Select blood group</option>
+          <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+          <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+        </select>
+        <label for="city">City</label>
+        <input id="city" name="city" placeholder="e.g. Bengaluru" required maxlength="50">
+        <label for="contact">Demo contact (optional)</label>
+        <input id="contact" name="contact" placeholder="Do not enter a real phone number" maxlength="30">
+        <button class="btn primary full" type="submit">Register demo donor</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section find-section" id="find">
+      <div class="section-heading">
+        <p class="eyebrow">SEARCH THE DEMO LIST</p>
+        <h2>Find a donor</h2>
+        <p class="muted">Filter sample registrations by blood group and city.</p>
+      </div>
+      <div class="search-bar">
+        <select id="filterBlood">
+          <option value="">All blood groups</option>
+          <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+          <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+        </select>
+        <input id="filterCity" placeholder="Filter by city">
+        <button class="btn primary" id="searchBtn" type="button">Search</button>
+        <button class="btn secondary" id="resetBtn" type="button">Reset</button>
+      </div>
+      <div id="donorResults" class="donor-grid"></div>
+    </section>
+
+    <section class="emergency" id="about">
+      <div><p class="eyebrow">IMPORTANT</p><h2>Need blood urgently?</h2><p>This student demo cannot verify donors or arrange blood. For an actual medical need, contact a hospital or licensed blood bank directly. In India, use official health services and follow medical professionals' guidance.</p></div>
+      <div class="emergency-mark">♥</div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="drop">♥</span> LifeLink</a><p>Community blood donor website • Educational demo project</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
